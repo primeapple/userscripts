@@ -7,11 +7,12 @@ updates:
       - primeapple
     schedule:
       interval: "weekly"
-    cooldown:
-      default-days: 10
     commit-message:
-      prefix: "chore"
-      prefix-development: "chore(deps-dev)"
+      prefix-development: "chore(deps-npm)"
+    groups:
+      npm-updates:
+        patterns:
+          - "*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -19,7 +20,5 @@ updates:
       - primeapple
     schedule:
       interval: "weekly"
-    cooldown:
-      default-days: 10
     commit-message:
       prefix: "chore(deps-ci)"
